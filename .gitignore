@@ -1,0 +1,20 @@
+# Local build toolchain (JDK, Android SDK, Kotlin compiler) - re-created by toolchain/bootstrap.sh
+.toolchain/
+
+# Build intermediates
+build/
+*.log
+*.iml
+.gradle/
+local.properties
+
+# Debug signing material
+keystore/
+
+# Freebuff desktop internals
+.freebuff/
+.cloud-attachments/
+
+# IDE / OS
+.idea/
+.DS_Store

@@ -1,0 +1,5 @@
+--------- beginning of main
+11-30 18:08:29.540  1954  2014 I GVR     : fbo[0]=1 status=0x8cd5 depthBits=16 size=1170x1080
+11-30 18:08:29.542  1954  2014 I GVR     : fbo[1]=2 status=0x8cd5 depthBits=16 size=1170x1080
+11-30 18:08:37.122  1954  2014 I GVR     : screen=Home panels=8 tex=5 eyes=1170x1080/stereo surf=2340x1080 fbo=1,2 vp=1170,0,1170,1080 proj=0.900/0.975 fps=10.0 err=[]
+11-30 18:08:42.086  1954  2014 I GVR     : screen=Home panels=8 tex=5 eyes=1170x1080/stereo surf=2340x1080 fbo=1,2 vp=1170,0,1170,1080 proj=0.900/0.975 fps=10.0 err=[]

@@ -1,0 +1,7 @@
+--------- beginning of main
+11-30 17:48:27.047  4788  4815 I GVR     : fbo[0]=1 status=0x8cd5 depthBits=16 size=2340x1080
+11-30 17:48:36.337  4788  4815 I GVR     : screen=Home panels=8 tex=5 eyes=2340x1080/mono surf=2340x1080 fbo=1,0 vp=0,0,2340,1080 proj=0.900/1.951 fps=10.0 err=[]
+11-30 17:48:42.758  4788  4815 I GVR     : screen=Home panels=8 tex=5 eyes=2340x1080/mono surf=2340x1080 fbo=1,0 vp=0,0,2340,1080 proj=0.900/1.951 fps=10.0 err=[]
+11-30 17:48:47.777  4788  4815 I GVR     : screen=Home panels=8 tex=5 eyes=2340x1080/mono surf=2340x1080 fbo=1,0 vp=0,0,2340,1080 proj=0.900/1.951 fps=10.0 err=[]
+11-30 17:48:52.033  4788  4815 I GVR     : screen=Home panels=8 tex=5 eyes=2340x1080/mono surf=2340x1080 fbo=1,0 vp=0,0,2340,1080 proj=0.900/1.951 fps=10.0 err=[]
+11-30 17:48:55.938  4788  4815 I GVR     : screen=Home panels=8 tex=5 eyes=2340x1080/mono surf=2340x1080 fbo=1,0 vp=0,0,2340,1080 proj=0.900/1.951 fps=10.0 err=[]
